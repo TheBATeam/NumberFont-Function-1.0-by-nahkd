@@ -1,7 +1,7 @@
 @Echo off
 cls
 
-Title NumberFont 1.0 - Demo - www.thebateam.org
+Title NumberFont 1.0 - Demo - https://batch-man.com
 Set "Path=%Path%;%cd%;%cd%\files"
 Color 0a
 
